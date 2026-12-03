@@ -34,11 +34,13 @@ try.........
 ## Recursion
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0231-power-of-two](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0070-climbing-stairs](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -70,4 +72,8 @@ try.........
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
+## String
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 <!---LeetCode Topics End-->
