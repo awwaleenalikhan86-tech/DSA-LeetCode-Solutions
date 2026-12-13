@@ -60,6 +60,7 @@ try.........
 | [0015-3sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0031-next-permutation) |
+| [0125-valid-palindrome](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 ## Sorting
 |  |
 | ------- |
@@ -85,6 +86,7 @@ try.........
 | ------- |
 | [0010-regular-expression-matching](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0125-valid-palindrome](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 ## Trie
 |  |
 | ------- |
