@@ -15,6 +15,7 @@ try.........
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0217-contains-duplicate) |
@@ -35,6 +36,7 @@ try.........
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0231-power-of-two) |
 ## Recursion
@@ -91,4 +93,8 @@ try.........
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
