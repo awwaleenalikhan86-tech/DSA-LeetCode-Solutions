@@ -20,6 +20,7 @@ try.........
 | [0136-single-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0136-single-number) |
 | [0198-house-robber](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 ## Hash Table
 |  |
@@ -53,6 +54,7 @@ try.........
 | [0010-regular-expression-matching](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0070-climbing-stairs](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 ## Memoization
@@ -104,9 +106,15 @@ try.........
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
