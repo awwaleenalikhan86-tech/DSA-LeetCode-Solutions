@@ -20,6 +20,7 @@ try.........
 | [0136-single-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0136-single-number) |
 | [0198-house-robber](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -53,6 +54,7 @@ try.........
 | [0070-climbing-stairs](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+| [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 ## Memoization
 |  |
 | ------- |
@@ -99,4 +101,12 @@ try.........
 |  |
 | ------- |
 | [0078-subsets](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0078-subsets) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
