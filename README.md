@@ -22,6 +22,7 @@ try.........
 | [0217-contains-duplicate](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -57,6 +58,7 @@ try.........
 | [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 ## Memoization
 |  |
 | ------- |
@@ -117,4 +119,8 @@ try.........
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
+## Matrix
+|  |
+| ------- |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 <!---LeetCode Topics End-->
