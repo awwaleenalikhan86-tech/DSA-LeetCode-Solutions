@@ -21,6 +21,7 @@ try.........
 | [0198-house-robber](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 ## Hash Table
@@ -56,6 +57,7 @@ try.........
 | [0070-climbing-stairs](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
@@ -109,6 +111,7 @@ try.........
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
@@ -123,4 +126,8 @@ try.........
 |  |
 | ------- |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
