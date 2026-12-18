@@ -14,6 +14,7 @@ try.........
 | [0033-search-in-rotated-sorted-array](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0035-search-insert-position) |
+| [0055-jump-game](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
@@ -54,6 +55,7 @@ try.........
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
+| [0055-jump-game](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
@@ -130,4 +132,8 @@ try.........
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
