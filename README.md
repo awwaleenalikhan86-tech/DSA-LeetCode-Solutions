@@ -17,6 +17,7 @@ try.........
 | [0055-jump-game](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0078-subsets) |
+| [0120-triangle](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0120-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0136-single-number) |
 | [0198-house-robber](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0198-house-robber) |
@@ -57,6 +58,7 @@ try.........
 | [0010-regular-expression-matching](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0055-jump-game](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [0120-triangle](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
