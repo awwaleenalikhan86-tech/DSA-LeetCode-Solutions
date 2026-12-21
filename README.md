@@ -26,12 +26,14 @@ try.........
 | [0416-partition-equal-subset-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Math
 |  |
 | ------- |
@@ -82,6 +84,7 @@ try.........
 | ------- |
 | [0015-3sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Binary Search
 |  |
 | ------- |
@@ -138,4 +141,8 @@ try.........
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0055-jump-game) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 <!---LeetCode Topics End-->
