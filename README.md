@@ -16,6 +16,7 @@ try.........
 | [0035-search-insert-position](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0078-subsets) |
@@ -123,6 +124,7 @@ try.........
 | [0017-letter-combinations-of-a-phone-number](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0216-combination-sum-iii) |
@@ -157,4 +159,8 @@ try.........
 |  |
 | ------- |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/awwaleenalikhan86-tech/DSA-LeetCode-Solutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
