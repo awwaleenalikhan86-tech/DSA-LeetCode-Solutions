@@ -1,87 +1,70 @@
 class Solution {
+    static boolean isSafe(int row, int col, int n, char[][]board){
+        //upper diagonal
+        int r = row-1;
+        int c = col-1;
 
-    static boolean isSafeMove(int rowIndex, int colIndex, int n, char[][] board) {
-
-        int row = rowIndex;
-        int col = colIndex - 1;
-
-        // left horizontal
-        while (col >= 0) {
-            if (board[row][col] == 'Q') {
+        while(r >= 0 && c >= 0){
+            if(board[r][c] == 'Q'){
                 return false;
             }
-            col--;
+            r--;
+            c--;
         }
 
-        // left upper diagonal
-        row = rowIndex - 1;
-        col = colIndex - 1;
+        //left horizontal
+        r = row;
+        c = col-1;
 
-        while (row >= 0 && col >= 0) {
-            if (board[row][col] == 'Q') {
+        while(c >= 0){
+            if(board[r][c] == 'Q'){
                 return false;
             }
-
-            row--;
-            col--;
+            // r--;
+            c--;
         }
 
-        // left lower diagonal
-        row = rowIndex + 1;
-        col = colIndex - 1;
+        //lower diagonal
+        r = row+1;
+        c = col-1;
 
-        while (row < n && col >= 0) {
-            if (board[row][col] == 'Q') {
+        while(r < n && c >= 0){
+            if(board[r][c] == 'Q'){
                 return false;
             }
-
-            row++;
-            col--;
+            r++;
+            c--;
         }
-
         return true;
     }
-
-    static void solve(int n, char[][] board, int colIndex, List<List<String>> ans) {
-
-        if (colIndex >= n) {
-
-            List<String> temp = new ArrayList<>();
-
-            for (int i = 0; i < n; i++) {
-                temp.add(new String(board[i]));
-            }
-
-            ans.add(temp);
-            return;
+    static void solve(int n, char[][] board,List<List<String>> ans,int col){
+        if(col >= n){
+           List<String> temp = new ArrayList<>();
+           for(int i=0; i<n; i++){
+            temp.add(new String(board[i]));
+           }
+           ans.add(temp);
+           return;
         }
 
-        for (int row = 0; row < n; row++) {
+        for(int row=0; row<n; row++){
+           if(isSafe(row,col,n,board)){
+            board[row][col] = 'Q';
+            solve(n,board,ans,col+1);
 
-            if (isSafeMove(row, colIndex, n, board)) {
+            board[row][col] = '.';
+           }
 
-                board[row][colIndex] = 'Q';
-
-                solve(n, board, colIndex + 1, ans);
-
-                // Backtracking
-                board[row][colIndex] = '.';
-            }
         }
     }
-
     public List<List<String>> solveNQueens(int n) {
-
-        char[][] board = new char[n][n];
-
-        for (int i = 0; i < n; i++) {
+        char [][] board = new char[n][n];
+        for(int i=0; i<n; i++){
             Arrays.fill(board[i], '.');
         }
-
         List<List<String>> ans = new ArrayList<>();
-
-        solve(n, board, 0, ans);
-
+        int col = 0;
+        solve(n,board,ans,col);
         return ans;
     }
 }
